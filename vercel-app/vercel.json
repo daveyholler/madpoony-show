@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "name": "micropony",
+  "framework": "nextjs",
+  "functions": {
+    "pages/api/**/*.ts": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "SUPABASE_URL": "@supabase-url",
+    "SUPABASE_ANON_KEY": "@supabase-anon-key", 
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase-service-role-key",
+    "WEBHOOK_SECRET": "@webhook-secret",
+    "TWITTER_API_KEY": "@twitter-api-key",
+    "TWITTER_API_SECRET": "@twitter-api-secret",
+    "THREADS_APP_ID": "@threads-app-id",
+    "THREADS_APP_SECRET": "@threads-app-secret",
+    "LINKEDIN_CLIENT_ID": "@linkedin-client-id",
+    "LINKEDIN_CLIENT_SECRET": "@linkedin-client-secret",
+    "BLUESKY_HANDLE": "@bluesky-handle",
+    "BLUESKY_PASSWORD": "@bluesky-password"
+  },
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, PUT, DELETE, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization, x-webhook-secret" }
+      ]
+    }
+  ]
+}

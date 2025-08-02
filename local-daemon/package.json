@@ -1,0 +1,41 @@
+{
+  "name": "micropony-daemon",
+  "version": "1.0.0",
+  "description": "MicroPony Local Daemon - File Watcher and Processor",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "daemon": "pm2 start ecosystem.config.js",
+    "stop": "pm2 stop micropony-daemon",
+    "restart": "pm2 restart micropony-daemon",
+    "logs": "pm2 logs micropony-daemon",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["podcast", "daemon", "file-watcher", "automation"],
+  "author": "Davey Holler",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "axios": "^1.6.2",
+    "@supabase/supabase-js": "^2.39.1",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.1",
+    "mime-types": "^2.1.35",
+    "ffprobe": "^1.1.2",
+    "ffprobe-static": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/uuid": "^9.0.7",
+    "@types/mime-types": "^2.1.4",
+    "typescript": "^5.3.3",
+    "tsx": "^4.6.2",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "pm2": "^5.3.0"
+  }
+}

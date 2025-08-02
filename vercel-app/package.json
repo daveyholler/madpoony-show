@@ -1,0 +1,37 @@
+{
+  "name": "micropony-vercel",
+  "version": "1.0.0",
+  "description": "MicroPony Vercel Web App - API and Dashboard",
+  "main": "pages/index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["podcast", "hosting", "social-media", "vercel"],
+  "author": "Davey Holler",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@supabase/supabase-js": "^2.39.1",
+    "axios": "^1.6.2",
+    "uuid": "^9.0.1",
+    "rss": "^1.2.2",
+    "twitter-api-v2": "^1.24.0",
+    "@atproto/api": "^0.12.29",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.3",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.0.4"
+  }
+}
